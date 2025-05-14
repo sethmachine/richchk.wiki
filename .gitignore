@@ -1,0 +1,6 @@
+local/
+.idea/
+.claude/
+*.sh
+verification.md
+wiki-structure.md
