@@ -784,7 +784,7 @@ This section contains technology/special abilities settings:
 - **u16[24]:** Time required to develop technology. In order of technology id
 - **u16[24]:** Energy cost to cast technology/special ability. In order of technology id
 
-See [List of Technology IDs](#list-of-technology-ids) for technology ids.
+See [List of Technology IDs](#list-of-technology-ids) for technology ids. 
 
 ## "SWNM" - Switch Names
 

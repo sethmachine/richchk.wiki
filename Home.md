@@ -11,7 +11,7 @@ The Scenario.chk file is the primary data file for StarCraft maps (.scm, .scx fi
 - Triggers and mission objectives
 - Custom properties and settings
 
-Every map in StarCraft has a Scenario.chk file that defines all of its content and behavior.
+Every map in StarCraft has a Scenario.chk file that defines all of its content and behavior. 
 
 ## How to Use This Wiki
 
