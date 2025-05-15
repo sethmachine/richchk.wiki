@@ -17,7 +17,7 @@ Every map in StarCraft has a Scenario.chk file that defines all of its content a
 
 This wiki provides comprehensive documentation of the Scenario.chk file format in a single consolidated document:
 
-### [Scenario.chk Format Documentation](Scenario.chk.md)
+### [Scenario.chk Format Documentation](Scenario.chk)
 
 The documentation includes:
 
