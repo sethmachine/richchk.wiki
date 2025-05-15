@@ -15,36 +15,25 @@ Every map in StarCraft has a Scenario.chk file that defines all of its content a
 
 ## How to Use This Wiki
 
-This wiki is organized into two main sections:
+This wiki provides comprehensive documentation of the Scenario.chk file format in a single consolidated document:
 
-### [Scenario.chk Format](Scenario.chk.md)
+### [Scenario.chk Format Documentation](Scenario.chk.md)
 
-General information about the Scenario.chk file format, including:
-- Overall file structure
-- How sections are organized
-- Common properties and parsing information
+The documentation includes:
 
-### [Sections](Sections/README.md)
+- Overview of the CHK file format
+- Detailed documentation for all sections (TYPE, VER, IVER, etc.)
+- Data structures for each section with proper data types
+- Requirements and validation rules
+- Comprehensive appendix with reference information:
+  - Trigger condition and action codes
+  - Unit, upgrade, and technology IDs
+  - Player/Group IDs
+  - Score and resource types
+  - Flag values and constants
+  - Game mechanic reference data
 
-Documentation for each section in the Scenario.chk file. Each section is identified by a 4-character code and contains specific map data:
-
-| Section | Description | Details |
-|---------|-------------|---------|
-| TYPE | Map Type | [Details](Sections/TYPE.md) |
-| VER  | Format Version | [Details](Sections/VER.md) |
-| IVER/IVE2 | Map Version | [Details](Sections/IVER.md) |
-| MTXM | StarCraft Terrain | [Details](Sections/MTXM.md) |
-| UNIT | Placed Units | [Details](Sections/UNIT.md) |
-| TRIG | Triggers | [Details](Sections/TRIG.md) |
-| ... | *and many more* | [See all sections](Sections/README.md) |
-
-### [Appendix](Appendix/README.md)
-
-Reference information used throughout the Scenario.chk format:
-- Unit, upgrade, and technology IDs
-- Trigger condition and action codes
-- Flag values and constants
-- Game mechanic reference data
+The document includes a detailed table of contents for easy navigation and cross-references between sections.
 
 ## For Map Makers
 
