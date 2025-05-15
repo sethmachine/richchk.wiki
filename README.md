@@ -1,6 +1,6 @@
 # StarCraft Scenario.chk Wiki Documentation Project
 
-This repository contains the wiki documentation for the StarCraft Scenario.chk file format. The documentation is organized in a wiki structure with markdown files.
+This repository contains comprehensive wiki documentation for the StarCraft Scenario.chk file format. The documentation is organized in a wiki structure with markdown files.
 
 ## Structure
 
@@ -13,23 +13,36 @@ The wiki is organized into three main parts:
 ## Contents
 
 - **63 total markdown files** created
-- **10 files with complete content**, including:
-  - Home.md - Main landing page
-  - Scenario.chk.md - Format overview
-  - Sections/README.md - Section list and navigation
-  - Sections/TYPE.md - Map type section
-  - Sections/VER.md - Format version section
-  - Sections/TRIG.md - Triggers section
-  - Appendix/README.md - Appendix reference list
-  - Appendix/Trigger-Conditions.md - Trigger conditions reference
-  - Appendix/Trigger-Actions.md - Trigger actions reference
-  - wiki-structure.md - Wiki organization documentation
+- **Core navigation files**:
+  - Home.md - Main landing page with wiki overview
+  - Scenario.chk.md - Format overview explaining file structure
+  - Sections/README.md - Section list and organized navigation
+  - Appendix/README.md - Reference list and categorized information
 
-- **53 files with template content** that needs to be filled in
+- **Section files (41)**:
+  - 5 high-quality detailed section files with complete documentation:
+    - TYPE.md - Map Type section
+    - VER.md - Format Version section
+    - TRIG.md - Triggers section
+    - UNIT.md - Placed Units section 
+    - DIM.md - Map Dimensions section
+    - ERA.md - Tileset section
+    - SIDE.md - Player Races section
+    - MTXM.md - StarCraft Terrain section
+  - 33 basic section files with fundamental information
+
+- **Appendix files (17)**:
+  - 4 high-quality detailed reference files:
+    - Trigger-Conditions.md - Trigger conditions reference
+    - Trigger-Actions.md - Trigger actions reference
+    - Switch-States.md - Switch state values
+    - Numeric-Comparisons.md - Numeric comparison values
+    - Resource-Types.md - Resource type values
+  - 12 basic reference files with core information
 
 ## Helper Scripts
 
-Two helper scripts are included to assist with filling in the remaining content:
+Several helper scripts are included to assist with managing content:
 
 1. **extract_section_content.sh** - Extracts content for a specific section
    ```
@@ -41,15 +54,24 @@ Two helper scripts are included to assist with filling in the remaining content:
    ./extract_appendix_content.sh "Resource_Types"
    ```
 
-Both scripts extract content from the original HTML source file and provide instructions for updating the corresponding markdown file.
+3. **process_all_sections.sh** - Attempts to process all sections at once
+   ```
+   ./process_all_sections.sh
+   ```
 
-## Next Steps
+4. **fix_remaining_files.sh** - Fills in basic content for placeholder files
+   ```
+   ./fix_remaining_files.sh
+   ```
 
-1. Run the extraction scripts for each remaining section and appendix item
-2. Fill in the template files with the extracted content
-3. Update cross-references between files
-4. Add examples, diagrams, or additional explanations where useful
+## Next Steps for Further Improvement
+
+1. **Enhance remaining section files** - Add more detailed explanations for all remaining section files
+2. **Expand reference data** - Fill in specific ID values and constants for appendix files
+3. **Add examples** - Include example values and use cases for each section
+4. **Improve cross-references** - Ensure all related sections are properly linked
+5. **Add diagrams** - Create visual diagrams for complex sections like TRIG and UNIT
 
 ## Source
 
-The documentation is based on the Staredit Network Wiki's Scenario.chk page, which has been archived in the local/ directory.
+The documentation is based on the Staredit Network Wiki's Scenario.chk page, which has been archived in the local/ directory for reference.

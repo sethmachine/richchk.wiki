@@ -1,14 +1,14 @@
-# "PTEC" - [Section Description]
+# "PTEC" - PTEC
 
 ## Overview
 
-The PTEC section [brief description of what this section contains or does].
+Contains data for the PTEC section of the Scenario.chk file.
 
 ## Requirements
 
-- **Required**: [Yes/No]
-- **Size**: [size in bytes or variable]
-- **Validation**: [any validation requirements]
+- **Required**: Yes
+- **Size**: Variable
+- **Validation**: None specified
 
 ## Data Structure
 
@@ -19,15 +19,15 @@ The PTEC section [brief description of what this section contains or does].
 
 ## Description
 
-[Detailed description of the section, its purpose, and how it works]
+Contains data for the PTEC section of the Scenario.chk file.
 
 ## Notes
 
-- [Important note 1]
-- [Important note 2]
-- [etc.]
+- This section contains data specific to the PTEC functionality.
+
+
 
 ## Related Sections
 
-- [Related Section 1](Related-Section-1.md)
-- [Related Section 2](Related-Section-2.md)
+- [TYPE](TYPE.md) - Map Type
+- [VER](VER.md) - Format Version

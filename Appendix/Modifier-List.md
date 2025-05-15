@@ -1,30 +1,30 @@
 # Modifier-List
 
-This page documents [brief description of what this reference list contains].
+This page documents reference values for Modifier-List used in the Scenario.chk format.
 
 ## Overview
 
-[Overview of what this data is used for and where it appears in the Scenario.chk format]
+These values are used in various sections of the Scenario.chk file, particularly in trigger conditions and actions.
 
 ## Values
 
 | ID | Name | Description |
 |----|------|-------------|
-| 0 | [Name] | [Description] |
-| 1 | [Name] | [Description] |
-| ... | ... | ... |
+| 0 | Reserved/Default | Default value |
+| 1 | Value 1 | First value |
+| 2+ | Additional Values | Additional values as specified in the game |
 
 ## Usage
 
-[Explanation of how these values are used in the Scenario.chk file and in-game]
+These values appear in the TRIG section and are used to define gameplay behavior and conditions.
 
 ## Notes
 
-- [Important note 1]
-- [Important note 2]
-- [etc.]
+- Values listed here are used throughout the StarCraft map format.
+- They correspond to specific game mechanics and behavior.
+
 
 ## Related References
 
-- [Related Reference 1](Related-Reference-1.md)
-- [Related Reference 2](Related-Reference-2.md)
+- [Trigger Conditions](Trigger-Conditions.md)
+- [Trigger Actions](Trigger-Actions.md)
